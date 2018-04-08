@@ -2,6 +2,6 @@
 
 - P139：Spring Data MongoDB的使用注意的第二点表述有误，应为“Spring Data MongoDB会把实体类中的id属性转换为_id，因此当你使用MongoTemplate做了数据操作后，再使用Mongo Java Driver查询的时候要使用_id而不是id。”。
 
-- P186: 本地缓存的第一点应具体为"ConcurrentHashMap"。
+- P186: 本地缓存的第一点应为"ConcurrentHashMap"。
 
 - P297: 此页最后一段表述模糊，是讲述的从旧版本JDK升级到JDK8时的一个问题。应为“使用Map还有一点需要注意的是，ConcurrentHashMap的keySet方法被修改了, 如果用到这个方法且声明的时候使用的ConcurrentHashMap，那么从旧版本JDK升级到JDK8时会报错，可以使用ConcurrentMap声明或者不要使用此方法。”。
