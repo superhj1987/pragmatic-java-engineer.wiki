@@ -1,8 +1,8 @@
-- P114：第二点，“Controller***防范***”应该为“Controller***方法***”。
+- P114：第二点，“Controller防范”应该为“Controller方法”。
 
 - P139：Spring Data MongoDB的使用注意的第二点表述有误，应为“Spring Data MongoDB会把实体类中的id属性转换为_id，因此当你使用MongoTemplate做了数据操作后，再使用Mongo Java Driver查询的时候要使用_id而不是id。”。
 
-- P153: “在数据库做主从分离的情况下，经常选择MyISAM作为***主库***的引擎。”应该为“在数据库做主从分离的情况下，经常选择MyISAM作为***从库***的引擎。”
+- P153: “在数据库做主从分离的情况下，经常选择MyISAM作为**主库**的引擎。”应该为“在数据库做主从分离的情况下，经常选择MyISAM作为**从库**的引擎。”
 
 - P186: 本地缓存的第一点应为"ConcurrentHashMap"。
 
