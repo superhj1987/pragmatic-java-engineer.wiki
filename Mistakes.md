@@ -8,6 +8,8 @@
 >
 > - P186: 本地缓存的第一点应为"ConcurrentHashMap"。
 >
-> - P272: 并发框架中的Executor最后一句表述有误，应为“所有的ExecutorService在使用submit或者周期性调度方法（scheduleWithFixedDelay和scheduleAtFixedRate）时对任务的异常都做了捕获...”。 
+> - P272: 并发框架中的Executor最后一句表述有误，应为“这里需要注意的一点是，所有的ExecutorService在使用submit或者周期性调度方法（scheduleWithFixedDelay和scheduleAtFixedRate）时对任务的异常都做了捕获，当任务代码抛出异常时，无法拿到错误，并且当使用的是周期调度时任务抛出异常后即会停止。需要你在自己的任务中（Runnable或者Callable）捕获异常并处理。”。 
+>
+> - P289: “第4点 属性名称转化”的最后一段改为**“ PropertyNamingStrategy还支持KebabCase（短横线连接单词）、PascalCase（大写字母开头）以及CamelCase（驼峰）。”**
 >
 > - P297: 此页最后一段表述模糊，是讲述的从旧版本JDK升级到JDK8时的一个问题。应为“使用Map还有一点需要注意的是，ConcurrentHashMap的keySet方法被修改了, 如果用到这个方法且声明的时候使用的ConcurrentHashMap，那么从旧版本JDK升级到JDK8时会报错，可以使用ConcurrentMap声明或者不要使用此方法。”。
