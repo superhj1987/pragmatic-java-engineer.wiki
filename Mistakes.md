@@ -1,10 +1,25 @@
+- P54: “提示”的第一点改为“.gitignore中添加不需要版本管理的文件，如：.DS\_Store、logs、target、node\_modules等。根据工程的类型不同这里需要加入的文件也不同。”
+
+- P67: “这里根据笔者自己的一些经验和实践，列出一些最为需要遵循的Java编码规范。”下面的第二点应为“变量和类命名务必具有意义，能让人一眼看出表示的意思。如userList表示用户列表，不要使用list、set、button这种无意义的命名方式。”
+
+- P69: 此页最后一点修改为“程序需要状态，对象不需要状态，如果对象有了状态，就会引发多线程问题。程序的状态应该统一由数据库、缓存、任务队列这些外部容器来容纳，处理时以局部变量的形式在线程内部流转直至被回收。”
+
 - P114：第二点，“Controller防范”应该为“Controller方法”。
 
 - P139：Spring Data MongoDB的使用注意的第二点表述有误，应为“Spring Data MongoDB会把实体类中的id属性转换为_id（MongoDB默认使用的主键field），因此当你使用MongoTemplate做了数据操作后，再使用Mongo Java Driver查询的时候要使用_id而不是id。”。
 
 - P153: “在数据库做主从分离的情况下，经常选择MyISAM作为**主库**的引擎。”应该为“在数据库做主从分离的情况下，经常选择MyISAM作为**从库**的引擎。”
 
+- P157: 第九点“使用limit offset查询缓慢时，可以借助索引来提高性能。”下面的SQL语句应该为"SELECT * FROM test\_user a JOIN (select id from test_user limit ?, ?) b
+                ON a.id = b.id
+"。
+
+- P162: “向对方账户增加n元”下面的修改为"update user_account set amount = amount + n where id = xx;
+"
+
 - P186: 本地缓存的第一点应为"ConcurrentHashMap"。
+
+- P262: “Selector在线程run方法中无线循环轮询准备就绪的Key。”改为“Selector在线程run方法中无限循环轮询准备就绪的Key。”
 
 - P272: 并发框架中的Executor最后一句表述有误，应为“这里需要注意的一点是，所有的ExecutorService在使用submit或者周期性调度方法（scheduleWithFixedDelay和scheduleAtFixedRate）时对任务的异常都做了捕获，当任务代码抛出异常时，无法拿到错误，并且当使用的是周期调度时任务抛出异常后即会停止。需要你在自己的任务中（Runnable或者Callable）捕获异常并处理。”。 
 
