@@ -1,15 +1,17 @@
 ### 《Java工程师修炼之道》勘误列表
 
-> - P114：第二点，“Controller防范”应该为“Controller方法”。
->
-> - P139：Spring Data MongoDB的使用注意的第二点表述有误，应为“Spring Data MongoDB会把实体类中的id属性转换为_id（MongoDB默认使用的主键field），因此当你使用MongoTemplate做了数据操作后，再使用Mongo Java Driver查询的时候要使用_id而不是id。”。
->
-> - P153: “在数据库做主从分离的情况下，经常选择MyISAM作为**主库**的引擎。”应该为“在数据库做主从分离的情况下，经常选择MyISAM作为**从库**的引擎。”
->
-> - P186: 本地缓存的第一点应为"ConcurrentHashMap"。
->
-> - P272: 并发框架中的Executor最后一句表述有误，应为“这里需要注意的一点是，所有的ExecutorService在使用submit或者周期性调度方法（scheduleWithFixedDelay和scheduleAtFixedRate）时对任务的异常都做了捕获，当任务代码抛出异常时，无法拿到错误，并且当使用的是周期调度时任务抛出异常后即会停止。需要你在自己的任务中（Runnable或者Callable）捕获异常并处理。”。 
->
-> - P289: “第4点 属性名称转化”的最后一段改为“ PropertyNamingStrategy还支持KebabCase（短横线连接单词）、PascalCase（大写字母开头）以及CamelCase（驼峰）。”
->
-> - P297: 此页最后一段表述模糊，是讲述的从旧版本JDK升级到JDK8时的一个问题。应为“使用Map还有一点需要注意的是，ConcurrentHashMap的keySet方法被修改了, 如果用到这个方法且声明的时候使用的ConcurrentHashMap，那么从旧版本JDK升级到JDK8时会报错，可以使用ConcurrentMap声明或者不要使用此方法。”。
+- P114：第二点，“Controller防范”应该为“Controller方法”。
+
+- P139：Spring Data MongoDB的使用注意的第二点表述有误，应为“Spring Data MongoDB会把实体类中的id属性转换为_id（MongoDB默认使用的主键field），因此当你使用MongoTemplate做了数据操作后，再使用Mongo Java Driver查询的时候要使用_id而不是id。”。
+
+- P153: “在数据库做主从分离的情况下，经常选择MyISAM作为**主库**的引擎。”应该为“在数据库做主从分离的情况下，经常选择MyISAM作为**从库**的引擎。”
+
+- P186: 本地缓存的第一点应为"ConcurrentHashMap"。
+
+- P272: 并发框架中的Executor最后一句表述有误，应为“这里需要注意的一点是，所有的ExecutorService在使用submit或者周期性调度方法（scheduleWithFixedDelay和scheduleAtFixedRate）时对任务的异常都做了捕获，当任务代码抛出异常时，无法拿到错误，并且当使用的是周期调度时任务抛出异常后即会停止。需要你在自己的任务中（Runnable或者Callable）捕获异常并处理。”。 
+
+- P289: “第4点 属性名称转化”的最后一段改为“ PropertyNamingStrategy还支持KebabCase（短横线连接单词）、PascalCase（大写字母开头）以及CamelCase（驼峰）。”
+
+- P297: 此页最后一段表述模糊，是讲述的从旧版本JDK升级到JDK8时的一个问题。应为“使用Map还有一点需要注意的是，ConcurrentHashMap的keySet方法被修改了, 如果用到这个方法且声明的时候使用的ConcurrentHashMap，那么从旧版本JDK升级到JDK8时会报错，可以使用ConcurrentMap声明或者不要使用此方法。”。
+
+- P298: ”LocalDateTime.now()；//当前事件“改为**"LocalDateTime.now(); //当前时间"**
