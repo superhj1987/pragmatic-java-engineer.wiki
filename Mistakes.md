@@ -4,6 +4,8 @@
 
 - P69: 此页最后一点修改为“程序需要状态，对象不需要状态，如果对象有了状态，就会引发多线程问题。程序的状态应该统一由数据库、缓存、任务队列这些外部容器来容纳，处理时以局部变量的形式在线程内部流转直至被回收。”
 
+- P90: “4) 切换 JCL 到 SLF4J。”中的“jul-over-slf4j”应为“jcl-over-slf4j”
+
 - P114：第二点，“Controller防范”应该为“Controller方法”。
 
 - P139：Spring Data MongoDB的使用注意的第二点表述有误，应为“Spring Data MongoDB会把实体类中的id属性转换为_id（MongoDB默认使用的主键field），因此当你使用MongoTemplate做了数据操作后，再使用Mongo Java Driver查询的时候要使用_id而不是id。”。
