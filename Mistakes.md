@@ -31,6 +31,6 @@
 
 - P298: "LocalDateTime.now()；//当前事件"改为"LocalDateTime.now(); //当前时间"
 
-- P315: 最后一段中“ps -Le”为“ps -p [pid] -Leo pid,lwp,pcpu --sort -pcpu”
+- P315: 最后一段中的“ps -Le”应为“ps -p [pid] -Leo pid,lwp,pcpu --sort -pcpu”
 
 - P326: "打开GC日志..."这一点下面的配置应为“-XX:PrintHeapAtGC -XX:+PrintGCDetails -XX:+PrintGCDateStamps -Xloggc:$CATALINA_BASE/logs/gc.log”
