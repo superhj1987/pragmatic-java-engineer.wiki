@@ -30,3 +30,7 @@
 - P297: 此页最后一段表述模糊，是讲述的从旧版本JDK升级到JDK8时的一个问题。应为“使用Map还有一点需要注意的是，ConcurrentHashMap的keySet方法被修改了, 如果用到这个方法且声明的时候使用的ConcurrentHashMap，那么从旧版本JDK升级到JDK8时会报错，可以使用ConcurrentMap声明或者不要使用此方法。”。
 
 - P298: "LocalDateTime.now()；//当前事件"改为"LocalDateTime.now(); //当前时间"
+
+- P315: 最后一段“ps -Le”为“ps -p [pid] -Leo pid,lwp,pcpu --sort -pcpu”
+
+- P326: "打开GC日志..."这一点下面的配置应为“-XX:PrintHeapAtGC -XX:+PrintGCDetails -XX:+PrintGCDateStamps -Xloggc:$CATALINA_BASE/logs/gc.log”
