@@ -29,7 +29,9 @@
 
 - P297: 此页最后一段表述模糊，是讲述的从旧版本JDK升级到JDK8时的一个问题。应为“使用Map还有一点需要注意的是，ConcurrentHashMap的keySet方法被修改了, 如果用到这个方法且声明的时候使用的ConcurrentHashMap，那么从旧版本JDK升级到JDK8时会报错，可以使用ConcurrentMap声明或者不要使用此方法。”。
 
-- P298: "LocalDateTime.now()；//当前事件"改为"LocalDateTime.now(); //当前时间"
+- P298: "LocalDateTime.now()；//当前事件"应为"LocalDateTime.now(); //当前时间"
+
+- P310: 倒数第二段“CPU的情况可以通过查看/proc/cpu来获得”应为“CPU的情况可以通过查看/proc/cpuinfo来获得”
 
 - P315: 最后一段中的“ps -Le”应为“ps -p [pid] -Leo pid,lwp,pcpu --sort -pcpu”
 
