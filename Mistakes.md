@@ -1,3 +1,6 @@
+- P59：单元测试的代码中“public static void initMethod”和“public static void afterMethod”应该为“public void initMethod”和“public 
+ void afterMethod”
+
 - P54: “提示”的第一点改为“.gitignore中添加不需要版本管理的文件，如：.DS\_Store、logs、target、node\_modules等。根据工程的类型不同这里需要加入的文件也不同。”
 
 - P67: “这里根据笔者自己的一些经验和实践，列出一些最为需要遵循的Java编码规范。”下面的第二点应为“变量和类命名务必具有意义，能让人一眼看出表示的意思。如userList表示用户列表，不要使用list、set、button这种无意义的命名方式。”
