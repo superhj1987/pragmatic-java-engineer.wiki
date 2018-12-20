@@ -1,4 +1,4 @@
-**以下错误以版次1为基础**
+**以下错误以版次1为基础，部分错误在后续的两次重印已经修复或者页码发生了变动。**
 
 - P59：单元测试的代码中“public static void initMethod”和“public static void afterMethod”应该为“public void initMethod”和“public 
  void afterMethod”
