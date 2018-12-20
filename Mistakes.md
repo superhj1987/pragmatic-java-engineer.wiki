@@ -9,7 +9,7 @@
 
 - P86: “3.3日志”这一节，在构造Logger时，由于一些代码片段没有写出所在的类，因此使用了this.getClass()代替了类对象字面量，没有做特殊说明，造成了读者误解。在实际使用时，this.getClass()都应该换成所在类的类对象字面量，如"LoggerTest.class"。
 
-- P90: “4) 切换 JCL 到 SLF4J。”中的“jul-over-slf4j”应为“jcl-over-slf4j”
+- P99: “4) 切换 JCL 到 SLF4J。”中的“jul-over-slf4j”应为“jcl-over-slf4j”
 
 - P114：第二点，“Controller防范”应该为“Controller方法”。
 
