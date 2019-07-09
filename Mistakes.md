@@ -53,3 +53,5 @@
 - P315: 最后一段中的“ps -Le”应为“ps -p [pid] -Leo pid,lwp,pcpu --sort -pcpu”
 
 - P326: "打开GC日志..."这一点下面的配置应为“-XX:PrintHeapAtGC -XX:+PrintGCDetails -XX:+PrintGCDateStamps -Xloggc:$CATALINA_BASE/logs/gc.log”
+
+- P370: 第24点，“show innodb engine status”应该为“show engine innodb status”
